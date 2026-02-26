@@ -1,4 +1,4 @@
-# My Plush Tycoon Doc
+# My Plush Tycoon
 ## Avatar Size
 I recommended changing the size of Character to 6.3 studs.
 For this go into File > Avatar Settings
@@ -9,7 +9,7 @@ For this go into File > Avatar Settings
 For open admin console you need to press "F3" this hotkey can be changed in StarterPlayer > StarterPlayerScripts > CMDr
 To add your self as an admin just add your roblox UserId into Users (ModuleScript).
 
-<img width="214" height="135" alt="image" src="https://github.com/user-attachments/assets/d22917bf-001e-40f2-8da6-a63b12dac340" />
+<img width="245" height="131" alt="image" src="https://github.com/user-attachments/assets/019519b4-0871-4003-afa7-da756ab22392" />
 
 ```luau
 return {
