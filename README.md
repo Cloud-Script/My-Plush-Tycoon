@@ -1,4 +1,3 @@
-# My Plush Tycoon
 ## Avatar Size
 I recommended changing the size of Character to 6.3 studs.
 For this go into File > Avatar Settings
