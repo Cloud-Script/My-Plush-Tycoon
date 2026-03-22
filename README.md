@@ -99,3 +99,37 @@ Rewards = {
 	Boosts = {BoostName = 1 Amount}, -- You can see in the exemple upper!
 },
 ```
+
+## Add Buttons & Unlockables
+First, create the items you want to add to your tycoon.  
+For example, we’ll use a crate.
+
+- Place your unlockable where you want it in the map, then move it into:  
+  **Workspace > Tycoons > Templates > Unlockables**
+- Clone a button (green, or purple if it’s a rebirth unlockable) and place it near your unlockable.
+- Make sure the button is inside the **Buttons** folder.
+
+### Unlockables Configuration!
+The system works with **attributes** and **tags**.
+Your unlockable must have the following attribute:
+- **UnlockId**: Set the ID that matches the button (see Button Configuration below).<img width="1082" height="605" alt="image" src="https://github.com/user-attachments/assets/2064e1e1-15f5-4729-8181-58a41f0811d4" />
+
+### Button Configuration!
+If you cloned an existing button, it should already have tags and attributes set. You only need to edit them:
+- **DisplayName**: The name shown on the button UI.
+- **Id**: Must match the unlockable’s ID.
+- **Price**: The cost of the button.
+- **UnlockId**: Works the same way as the unlockable’s UnlockId. Set it to the ID of the button required to unlock this one.
+- The button name in Explorer is not important; I forgot to change it in the screenshot, and it’s only used for easier identification.
+<img width="1344" height="605" alt="image" src="https://github.com/user-attachments/assets/ed796462-d58c-4bc6-ad14-8f5227417944" />
+
+### Some others info!
+- Each unlockable must have a **unique UnlockId**.
+- You can have multiple buttons with the same UnlockId.  
+  When one is purchased, all buttons with that UnlockId will appear.
+  
+- If you want to add an upgrader, dropper, or office NPC, just clone an existing one and edit its attributes; you can also modify the model, but:
+  - **Dropper:** Must have a part named **Drop** (this is where the plush will spawn).
+  - **Upgrader:** Must have a part named **Hit**.
+  - **Office:** Must include an NPC.
+  - **Tool:** You must place the tool in **ServerStorage.Gears** and make sure the tool’s attributes match its name.
